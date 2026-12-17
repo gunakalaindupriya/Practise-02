@@ -1,2 +1,18 @@
 This file is used for basic git concept
 
+Working Directory --> Staging Area --> Local Repository --> Remote Repository
+       
+git add <filename> --> git commit -m '<message>' --> git push -u origin main
+
+For configuration:
+
+git config --global user.name <username>
+git config --global user.email <user email add>
+
+To list configuration details:
+
+git config --global --list --show-origin
+
+To check status:
+
+git status
