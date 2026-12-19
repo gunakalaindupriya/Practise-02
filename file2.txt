@@ -1,6 +1,6 @@
 ----Today----
 
-Branches
+Restore, reset, revert
 
 git restore <filename> --> unstaged file to working directory by modifying the content
 git restore --staged <filename> --> staged file to working directory without modifying the content
