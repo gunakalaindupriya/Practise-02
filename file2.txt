@@ -1,3 +1,13 @@
-This is useing to check Restore command
+----Today----
 
-Testing Restore and Restore --staged
+Restore, Reset, Revert
+
+git restore <filename> --> unstaged file to working directory by modifying the content
+git restore --staged <filename> --> staged file to working directory without modifying the content
+
+git reset --hard <previous commit_id> --> Local repository to working directory by modifying the content
+git reset --soft <previous commit_id> --> Local repository to staging area without modifying the content
+git reset --mixed <previous commit_id> --> Local repository to working directory without modifying the content
+
+git revert <current commit_id> --> Remote repository to working directory by modifying the content
+                                  and then we have to push the file to update the content in remote repository
