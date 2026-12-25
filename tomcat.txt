@@ -56,6 +56,6 @@ cd bin/
 
 10. Check If Tomcat is Successfully Installed
 
-http://<Public IP address of ec2 instance>:8080
+Syntax: http://<Public IP address of ec2 instance>:8080
 
 Here You should see the Tomcat application

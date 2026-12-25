@@ -1,0 +1,48 @@
+-------------INTEGRATING GIT, MAVEN, TOMCAT (GMT)-----------------
+
+Pre-Requesites: Java-17 JRE
+--> Install and start the tomcat
+--> Install Maven and Git
+--> Keep the pom.xml in your git repo in prior.
+
+1. Install Maven & Git
+
+sudo yum install git maven -you
+
+2. Clone GitHub
+
+git clone <your remote repo url>
+ls --> Here, you should see pom.xml
+
+3. Build Package:
+
+mvn package  
+            --> This command will automatically created target folder.
+            --> In this target folder, you should see the artifact(.jar, .war, .ear files)
+            
+4. To check:
+
+ls
+cd target/ --> Here you should see the artifact file.
+
+5. Keep .war file in Tomact folder
+
+sudo cp /target/<.warfile>  /opt/<tomcat foldername>/webapps
+
+                            --> All the artifacts should be moved to webapps folder in Tomcat folder to run automatic deployment
+
+6. Check deployment
+
+cd <tomcat folder name>
+ls --> Here we should see .war file
+
+After few seconds, the .war file will convert as normal file.
+Then the deployment is done.
+
+7. Check in website
+
+Syntax: http://<Public IP Address of EC2 Instance>:8080/<appname>
+
+-------------------Successfully Deployed into Live---------------
+
+
