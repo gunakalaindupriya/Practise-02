@@ -25,7 +25,7 @@ ls --> Here, you should see pom.xml
 
 mvn package  
             --> This command will automatically created target folder.
-            --> In this target folder, you should the the artifact(.jar, .war, .ear files)
+            --> In this target folder, you should see the artifact(.jar, .war, .ear files)
             
 6. To check:
 

@@ -1,0 +1,61 @@
+----------------LAUNCHING TOMCAT IN EC2 INSTANCE------------------
+
+Pre-Requesites: Java-17 JRE
+--> Launch an EC2 instance by allowing Custom TCP having port range 8080 in anywhere
+
+1. Update Instance:
+
+sudo yum update -y 
+
+2. Install Java
+
+sudo yum list | grep java-17 
+                            --> Copy the headless application. It has JRE.
+sudo yum install <headless file> -y
+
+3. Check Java version
+
+java --version
+
+4. Install Tomcat
+
+i) Get Tar file
+                --> Go to tomcat official document
+                --> Tomcat 11 and copy link of tar file
+
+ii) /opt
+        --> It is used for optional or third party application packages
+
+iii) Set up Tomcat
+
+sudo wget <paste tar file link>
+
+5. Untar Tomcat file
+
+sudo tar -xvf <tar file>
+
+6. To Remove tar file
+
+sudo rm -rf <tar file>
+
+7. Remane tar file
+
+sudo mv <tar filename> <new filename>
+
+8. Change Ownership
+
+sudo chown -R ec2-user:ec2-user <filename>/ (Don't forget to keep / in filename ending)
+
+9. Start Tomcat
+
+cd <tomcat filename>
+ls
+cd bin/
+./startup.sh
+            --> It will start the tomcat
+
+10. Check If Tomcat is Successfully Installed
+
+http://<Public IP address of ec2 instance>:8080
+
+Here You should see the Tomcat application
