@@ -1,0 +1,67 @@
+Pre-Requesites: Java-21 JDE
+--> If you install maven it will automatically installs Required Java edition.
+--> Also, keep the pom.xml in your git repo in prior.
+
+1. To install Maven:
+
+sudo yum install maven -y
+
+2. To install Git:
+
+sudo yum install git -y
+
+3. To check versions:
+
+mvn --version
+java --version
+git --version
+
+4. To clone Remote Repo:
+
+git clone <your remote repo url>
+ls --> Here, you should see pom.xml
+
+5. Build Package:
+
+mvn package  
+            --> This command will automatically created target folder.
+            --> In this target folder, you should the the artifact(.jar, .war, .ear files)
+            
+6. To check:
+
+ls
+cd target/ --> Here you should see the artifact file.
+
+-----------Successfully Maven have built the Artifact file---------------
+
+Other Imp commands:
+
+1. Finding Maven Local Repository
+
+--> cd 
+        --> Go to root directory
+--> ls -a 
+        --> Here, you should see .m2 directory
+--> cd .m2/ 
+        --> There will be local repository
+
+2. Finding Settings.xml
+
+--> mvn --version
+                    --> Copy the maven path and go to that path.
+--> ls -a
+            --> Here you should see conf directory
+--> cd conf/
+            --> Here, settings.xml will be present.
+
+3. To see project structure
+
+sudo yum install tree -y
+tree
+
+
+
+
+
+
+
